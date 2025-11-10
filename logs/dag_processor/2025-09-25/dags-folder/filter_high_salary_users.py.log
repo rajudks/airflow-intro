@@ -1,0 +1,6 @@
+{"timestamp":"2025-09-25T00:01:22.630679","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-25T01:53:31.152657","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-25T02:03:31.852818","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-25T05:31:38.494475","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-25T06:06:36.716840","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-25T07:08:46.919231","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}

@@ -1,0 +1,17 @@
+{"timestamp":"2025-11-02T08:22:54.272755","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T08:53:45.179221","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T11:20:15.101898","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T11:20:47.707624","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T11:21:18.696445","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T11:21:51.701939","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T11:23:32.596252","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T11:24:50.142724","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T11:26:41.070998","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T11:29:56.030773","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T11:30:54.613342","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T11:32:00.733905","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T11:34:06.467240","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T11:34:37.527321","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T14:33:27.647471","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T23:07:49.133299","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-02T23:53:18.846503","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_high_salary_users.py","logger":"airflow.models.dagbag.DagBag"}

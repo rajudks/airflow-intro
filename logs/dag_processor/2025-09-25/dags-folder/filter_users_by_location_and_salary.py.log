@@ -1,0 +1,2 @@
+{"timestamp":"2025-09-25T09:10:25.190216","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_users_by_location_and_salary.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-25T12:12:47.413344","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/filter_users_by_location_and_salary.py","logger":"airflow.models.dagbag.DagBag"}

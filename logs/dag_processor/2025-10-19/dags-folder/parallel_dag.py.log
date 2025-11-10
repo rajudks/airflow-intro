@@ -1,0 +1,7 @@
+{"timestamp":"2025-10-19T10:31:49.929634","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/parallel_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-19T10:43:34.321792","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/parallel_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-19T10:53:47.528201","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/parallel_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-19T11:04:44.582923","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/parallel_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-19T11:11:47.776858","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/parallel_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-19T11:16:23.071419","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/parallel_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-19T11:32:15.100435","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/parallel_dag.py","logger":"airflow.models.dagbag.DagBag"}
